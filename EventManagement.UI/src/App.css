@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #1e293b;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #172554;
+    color: white;
+    padding: 30px 20px;
+}
+
+    .sidebar h2 {
+        font-size: 27px;
+        margin-bottom: 8px;
+    }
+
+.subtitle {
+    font-size: 12px;
+    color: #bfdbfe;
+    margin-bottom: 35px;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 10px;
+    border: none;
+    background: transparent;
+    color: white;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+    .sidebar button:hover,
+    .sidebar button.active {
+        background: #2563eb;
+    }
+
+.main {
+    flex: 1;
+    padding: 35px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+    header p {
+        color: #64748b;
+        margin-top: 8px;
+    }
+
+.profile {
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000d;
+}
+
+    .card h3 {
+        color: #64748b;
+        font-size: 16px;
+    }
+
+    .card h1 {
+        margin-top: 20px;
+        color: #2563eb;
+        font-size: 35px;
+    }
+
+.welcome {
+    background: white;
+    margin-top: 35px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000d;
+}
+
+    .welcome p {
+        color: #64748b;
+        margin: 15px 0;
+    }
+
+    .welcome button {
+        background: #2563eb;
+        color: white;
+        border: none;
+        padding: 13px 24px;
+        border-radius: 7px;
+        cursor: pointer;
+    }
+
+@media (max-width: 750px) {
+    .sidebar {
+        width: 180px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .main {
+        padding: 20px;
+    }
+}
